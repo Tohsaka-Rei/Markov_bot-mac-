@@ -1,1 +1,1 @@
-A chatbot base on Markov chain on macOS
+A chatbot based on Markov chain on macOS
